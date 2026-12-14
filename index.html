@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09050d">
+  <title>For Mahalakshmi ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ambient-glow"></div>
+<div id="stars"></div>
+<div id="petals"></div>
+
+<button class="music-control" id="musicToggle">
+  <span id="musicIcon">♫</span>
+  <span id="musicLabel">Music off</span>
+</button>
+
+<audio id="backgroundMusic" src="music/birthday-song.mp3" loop preload="auto" playsinline></audio>
+
+<!-- OPENING -->
+<section class="scene active" id="opening">
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+  <div class="butterfly butterfly-three">🦋</div>
+  <div class="butterfly butterfly-four">🦋</div>
+
+  <div class="heaven-gateway">
+    <div class="gateway-light"></div>
+    <div class="gateway-arch"></div>
+    <div class="gateway-door gateway-door-left"><span class="door-ornament"></span><i></i></div>
+    <div class="gateway-door gateway-door-right"><span class="door-ornament"></span><i></i></div>
+    <div class="gateway-stars">✦　✧　✦　✧　✦</div>
+    <div class="gateway-heart" aria-hidden="true"><span>♥</span></div>
+    <button class="gateway-next-button" id="gatewayNext" data-next="envelope" type="button">Let's Celebrate Special Day ✦</button>
+    <div class="gateway-rays"></div>
+    <div class="gateway-threshold"></div>
+  </div>
+
+  <div class="opening-content">
+    <p class="eyebrow opening-adventure-line">✦ YOUR LITTLE ADVENTURE STARTS HERE ✦</p>
+    <p class="eyebrow opening-original-line">A little world made just for you</p>
+    <h1 class="opening-title">Somewhere<br>between stars...</h1>
+    <p class="opening-subtitle">There is a surprise waiting.</p>
+  </div>
+  <div class="scroll-orbit"></div>
+</section>
+
+<!-- ENVELOPE -->
+<section class="scene envelope-scene" id="envelope">
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+
+  <p class="eyebrow">A message from my heart</p>
+  <h2 class="cinematic-heading envelope-heading">Something special is waiting inside</h2>
+
+  <div class="envelope-wrap" id="envelopeWrap">
+    <div class="envelope">
+      <div class="envelope-back"></div>
+      <div class="letter-preview">
+        <span class="letter-seal">M</span>
+        <span class="letter-preview-text">To my favourite person</span>
+      </div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-front"></div>
+    </div>
+    <div class="envelope-shadow"></div>
+  </div>
+
+  <button class="gold-button" id="openLetter">Open your letter ✉</button>
+</section>
+
+<!-- LETTER -->
+<section class="scene letter-scene" id="letter">
+  <div class="letter-stars" id="letterStars"></div>
+
+  <article class="full-letter">
+    <p class="letter-small">A few words from my heart</p>
+    <h2 class="script-name">Mahalakshmi</h2>
+    <div class="letter-divider">✦ ✧ ✦</div>
+
+    <p class="letter-message">
+      Before you came into my life, I never knew how beautiful
+      ordinary moments could become.
+    </p>
+
+    <p class="letter-message">
+      Since you came into my life, everything has become more
+      colourful, more meaningful and more beautiful.
+    </p>
+
+    <p class="letter-message">
+      I am truly happy to have you in my life. Your smile makes
+      my days brighter, and your presence makes every little
+      moment special.
+    </p>
+
+    <p class="letter-message">
+      I may not always find the perfect words, but I hope you
+      always know how precious you are to me.
+    </p>
+
+    <p class="letter-signature">With all my love ❤️</p>
+  </article>
+
+  <button class="gold-button" data-next="memories">Keep going ✦</button>
+</section>
+
+<!-- MEMORIES -->
+<section class="scene gallery-scene" id="memories">
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+
+  <div class="gallery-heading">
+    <p class="eyebrow">Little moments, endless memories</p>
+    <h2>Every moment with you is a favourite</h2>
+  </div>
+
+  <div class="memory-gallery">
+    <figure class="memory-card memory-one">
+      <div class="photo-frame">
+        <img src="images/photo1.JPG" alt="Our special memory">
+      </div>
+      <figcaption>My favourite memories</figcaption>
+    </figure>
+
+    <figure class="memory-card memory-two">
+      <div class="photo-frame">
+        <img src="images/photo2.JPG" alt="A beautiful moment">
+      </div>
+      <figcaption>Beautiful little moments</figcaption>
+    </figure>
+
+    <figure class="memory-card memory-three">
+      <div class="photo-frame">
+        <img src="images/photo3.JPG" alt="A treasured memory">
+      </div>
+      <figcaption>Always worth remembering</figcaption>
+    </figure>
+  </div>
+
+  <p class="gallery-note">
+    And I look forward to a lifetime of memories with you.
+  </p>
+
+  <button class="gold-button" data-next="gift">One more surprise ✧</button>
+</section>
+
+<!-- GIFT -->
+<section class="scene gift-scene" id="gift">
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+
+  <p class="eyebrow">A little something for you</p>
+  <h2 class="cinematic-heading gift-heading">Made with love, wrapped with care</h2>
+
+  <div class="gift-stage" id="giftStage">
+    <div class="gift-box">
+      <div class="gift-lid">
+        <div class="gift-bow"></div>
+      </div>
+      <div class="gift-body">
+        <div class="gift-ribbon"></div>
+      </div>
+    </div>
+    <div class="gift-glow"></div>
+  </div>
+
+  <button class="gold-button" id="openGift">Unwrap your surprise 🎁</button>
+
+  <p class="gift-reveal" id="giftReveal">
+    The best gift is having you in my life.
+  </p>
+
+  <div class="promise-moment" id="promiseMoment" aria-live="polite">
+    <div class="ring-box" id="ringBox">
+      <div class="ring-box-lid"></div>
+      <div class="ring-cushion"></div>
+      <div class="promise-ring">
+        <span class="ring-stone"></span>
+      </div>
+    </div>
+    <p class="promise-kicker">A little promise, from my heart</p>
+    <h2 class="promise-title">Every beautiful tomorrow, I want it with you.</h2>
+    <p class="promise-copy">The best gift is having you in my life, Mahalakshmi. You make my world brighter, and I choose you in every little moment.</p>
+    <button class="gold-button promise-button" id="openPromise">Open my heart ❤️</button>
+  </div>
+
+  <div class="heart-universe-screen" id="heartUniverseScreen" aria-live="polite">
+    <div class="universe-nebula"></div>
+    <div class="universe-orbit orbit-one"></div>
+    <div class="universe-orbit orbit-two"></div>
+    <div class="universe-stars" aria-hidden="true">✦　✧　·　✦　·　✧　✦　·　✧</div>
+    <div class="universe-heart-wrap">
+      <div class="universe-heart-aura"></div>
+      <div class="universe-heart">♥</div>
+      <div class="universe-heart-glint">✦</div>
+    </div>
+    <p class="universe-message-small">In every universe, in every lifetime...</p>
+    <h2 class="universe-message">My heart is yours,<br><span>Mahalakshmi</span></h2>
+    <p class="universe-message-note">You are my favourite part of every tomorrow. ❤️</p>
+    <button class="gold-button hidden" id="giftContinue" data-next="cake">Continue the celebration ✦</button>
+  </div>
+</section>
+
+<!-- CAKE -->
+<section class="scene cake-scene" id="cake">
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+  <div class="butterfly butterfly-three">🦋</div>
+
+  <p class="eyebrow">A magical birthday moment</p>
+  <h2>Make your beautiful wishes, Mahalakshmi</h2>
+
+  <div class="cake-stage" id="cakeStage">
+
+    <div class="candles" id="candles">
+      <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+      <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+      <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+      <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+      <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+    </div>
+
+    <div class="cake">
+      <div class="cake-top">
+        <div class="cake-decoration">✿</div>
+        <div class="cake-berries">● ● ● ● ●</div>
+      </div>
+      <div class="cake-layer layer-top"></div>
+      <div class="cake-layer layer-middle"></div>
+      <div class="cake-layer layer-bottom"></div>
+      <div class="cake-drips"></div>
+      <div class="cake-base"></div>
+    </div>
+
+    <div class="knife" id="cakeKnife">
+      <div class="knife-handle"></div>
+      <div class="knife-blade"></div>
+    </div>
+
+    <div class="cake-cut-line" id="cakeCutLine"></div>
+
+    <div class="cake-slice" id="cakeSlice">
+      <div class="slice-cream"></div>
+      <div class="slice-sponge"></div>
+      <div class="slice-bottom"></div>
+    </div>
+
+    <div class="cake-plate"></div>
+    <div class="slice-plate"></div>
+  </div>
+
+  <div class="cake-birthday-banner" aria-live="polite">
+    <span class="banner-sparkle">✦</span>
+    <p>Happy Birthday,</p>
+    <h3>My Dear Wife <span>♥</span></h3>
+    <small>Mahalakshmi · My forever celebration</small>
+    <span class="banner-sparkle">✧</span>
+  </div>
+
+  <p class="candle-instruction" id="candleInstruction">
+    Five candles, five beautiful wishes.
+  </p>
+
+  <button class="gold-button" id="blowCandles">Blow the candles ✨</button>
+  <button class="gold-button hidden" id="cutCake">
+    Let's cut the cake together ❤️
+  </button>
+  <button class="gold-button hidden" id="cakeContinue">
+    Let the celebration begin!
+  </button>
+</section>
+
+<!-- CHILDREN CELEBRATION -->
+<section class="scene children-scene" id="children">
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+  <div class="butterfly butterfly-three">🦋</div>
+  <div class="butterfly butterfly-four">🦋</div>
+
+  <p class="eyebrow">A special celebration for you</p>
+  <h2>Everybody, let's celebrate!</h2>
+
+  <div class="kids-party">
+    <div class="kid kid-one">
+      <div class="kid-head"><span class="kid-hair"></span><span class="kid-face">◡</span></div>
+      <div class="kid-body"></div>
+      <div class="kid-arm left"></div>
+      <div class="kid-arm right"></div>
+      <div class="kid-leg left"></div>
+      <div class="kid-leg right"></div>
+    </div>
+
+    <div class="kid kid-two">
+      <div class="kid-head"><span class="kid-hair"></span><span class="kid-face">◡</span></div>
+      <div class="kid-body"></div>
+      <div class="kid-arm left"></div>
+      <div class="kid-arm right"></div>
+      <div class="kid-leg left"></div>
+      <div class="kid-leg right"></div>
+    </div>
+
+    <div class="kid kid-three">
+      <div class="kid-head"><span class="kid-hair"></span><span class="kid-face">◡</span></div>
+      <div class="kid-body"></div>
+      <div class="kid-arm left"></div>
+      <div class="kid-arm right"></div>
+      <div class="kid-leg left"></div>
+      <div class="kid-leg right"></div>
+    </div>
+
+    <div class="kid kid-four">
+      <div class="kid-head"><span class="kid-hair"></span><span class="kid-face">◡</span></div>
+      <div class="kid-body"></div>
+      <div class="kid-arm left"></div>
+      <div class="kid-arm right"></div>
+      <div class="kid-leg left"></div>
+      <div class="kid-leg right"></div>
+    </div>
+  </div>
+
+  <div class="birthday-lyrics" id="birthdayLyrics">
+    <p>🎵 Happy birthday to you! 🎵</p>
+    <p>Happy birthday dear Mahalakshmi!</p>
+    <p>May all your dreams come true! ❤️</p>
+  </div>
+
+  <button class="gold-button" data-next="finale">
+    The grand surprise ✨
+  </button>
+</section>
+
+<!-- FINALE -->
+<section class="scene finale-scene" id="finale">
+  <canvas id="fireworks"></canvas>
+
+  <div class="butterfly butterfly-one">🦋</div>
+  <div class="butterfly butterfly-two">🦋</div>
+
+  <div class="finale-content">
+    <p class="eyebrow">To my favourite person in the universe</p>
+
+    <h1 class="finale-name">Mahalakshmi</h1>
+
+    <div class="finale-line"></div>
+
+    <h2>Happy Birthday, my love ❤️</h2>
+
+    <p class="finale-message">
+      May your life always shine as beautifully as you make mine.
+      I am so lucky to have you. Here's to more laughter, more love,
+      and countless beautiful memories together.
+    </p>
+
+    <p class="finale-signature">Forever yours.</p>
+
+    <button class="gold-button" id="replay">Relive the surprise ↻</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
